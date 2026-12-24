@@ -1,0 +1,44 @@
+{
+  "name": "erp-ecommerce-sync",
+  "version": "1.0.0",
+  "description": "Motor de sincronização incremental ERP -> E-commerce (Delta MD5, SQLite WAL, Cron, vigência promocional e adapters desacoplados)",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "demo": "tsx src/cli/run-demo.ts",
+    "sync:now": "tsx src/cli/run-demo.ts",
+    "test": "tsx --test tests/sync.test.ts"
+  },
+  "keywords": [
+    "erp",
+    "ecommerce",
+    "sync",
+    "delta-sync",
+    "md5",
+    "sqlite",
+    "typescript",
+    "cron"
+  ],
+  "author": "Brenan Araújo",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-cron": "^3.0.3",
+    "winston": "^3.13.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.0.0",
+    "@types/node-cron": "^3.0.11",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
